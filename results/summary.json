@@ -1,0 +1,323 @@
+{
+  "data": {
+    "students": 21,
+    "metadata_rows_removed": 1,
+    "selected_source_columns": [
+      "Assignment 1 - Number Representation (229627)",
+      "Assignment 2 - Analytical Engine Assembly (230159)",
+      "Assignment 3 - Digital Logic (230820)",
+      "Assignment 4 - Higher Level Circuits (231380)",
+      "Assignment 5 - Pipelines (231980)",
+      "Reading Quiz 1 (227863)",
+      "Reading Quiz 2 (229964)",
+      "Reading Quiz 3 (230315)",
+      "Reading Quiz 4 (231149)",
+      "Reading Quiz 5 (231722)",
+      "Midterm (233080)",
+      "Final (233081)"
+    ],
+    "target_column": "Final (233081)",
+    "final_exam_possible_points": 15.0,
+    "source_file": "CSC310AnonymizedGrades.csv"
+  },
+  "evaluation": "Leave-one-out cross-validation; 20 training rows per fold for supplied 21-student file",
+  "features": [
+    "Assignments_1_to_5_pct",
+    "Quizzes_1_to_5_pct",
+    "Midterm_pct"
+  ],
+  "metrics": [
+    {
+      "Model": "Training-mean baseline",
+      "MAE": 17.990476190476187,
+      "RMSE": 20.642028324109365,
+      "R2": -0.10249999999999981
+    },
+    {
+      "Model": "Midterm only",
+      "MAE": 15.87165010661585,
+      "RMSE": 19.992649722043033,
+      "R2": -0.03422390784431162
+    },
+    {
+      "Model": "Multiple regression",
+      "MAE": 16.122911947567395,
+      "RMSE": 20.199777915212017,
+      "R2": -0.05576448393740541
+    }
+  ],
+  "fold_diagnostics": {
+    "Midterm only": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "iterations": 222,
+        "converged": true
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "iterations": 223,
+        "converged": true
+      }
+    ],
+    "Multiple regression": [
+      {
+        "held_out_student": 1,
+        "training_rows": 20,
+        "iterations": 490,
+        "converged": true
+      },
+      {
+        "held_out_student": 2,
+        "training_rows": 20,
+        "iterations": 543,
+        "converged": true
+      },
+      {
+        "held_out_student": 3,
+        "training_rows": 20,
+        "iterations": 477,
+        "converged": true
+      },
+      {
+        "held_out_student": 4,
+        "training_rows": 20,
+        "iterations": 512,
+        "converged": true
+      },
+      {
+        "held_out_student": 5,
+        "training_rows": 20,
+        "iterations": 633,
+        "converged": true
+      },
+      {
+        "held_out_student": 6,
+        "training_rows": 20,
+        "iterations": 479,
+        "converged": true
+      },
+      {
+        "held_out_student": 7,
+        "training_rows": 20,
+        "iterations": 508,
+        "converged": true
+      },
+      {
+        "held_out_student": 8,
+        "training_rows": 20,
+        "iterations": 494,
+        "converged": true
+      },
+      {
+        "held_out_student": 9,
+        "training_rows": 20,
+        "iterations": 506,
+        "converged": true
+      },
+      {
+        "held_out_student": 10,
+        "training_rows": 20,
+        "iterations": 495,
+        "converged": true
+      },
+      {
+        "held_out_student": 11,
+        "training_rows": 20,
+        "iterations": 495,
+        "converged": true
+      },
+      {
+        "held_out_student": 12,
+        "training_rows": 20,
+        "iterations": 601,
+        "converged": true
+      },
+      {
+        "held_out_student": 13,
+        "training_rows": 20,
+        "iterations": 554,
+        "converged": true
+      },
+      {
+        "held_out_student": 14,
+        "training_rows": 20,
+        "iterations": 462,
+        "converged": true
+      },
+      {
+        "held_out_student": 15,
+        "training_rows": 20,
+        "iterations": 525,
+        "converged": true
+      },
+      {
+        "held_out_student": 16,
+        "training_rows": 20,
+        "iterations": 591,
+        "converged": true
+      },
+      {
+        "held_out_student": 17,
+        "training_rows": 20,
+        "iterations": 508,
+        "converged": true
+      },
+      {
+        "held_out_student": 18,
+        "training_rows": 20,
+        "iterations": 509,
+        "converged": true
+      },
+      {
+        "held_out_student": 19,
+        "training_rows": 20,
+        "iterations": 500,
+        "converged": true
+      },
+      {
+        "held_out_student": 20,
+        "training_rows": 20,
+        "iterations": 497,
+        "converged": true
+      },
+      {
+        "held_out_student": 21,
+        "training_rows": 20,
+        "iterations": 497,
+        "converged": true
+      }
+    ]
+  },
+  "full_data_model": {
+    "intercept": -9.281454037337,
+    "coefficients": [
+      -0.5496560517804513,
+      0.784003719680826,
+      0.6383184132983483
+    ],
+    "iterations": 512,
+    "converged": true
+  },
+  "settings": {
+    "learning_rate": 0.05,
+    "max_iterations": 30000,
+    "gradient_tolerance": 1e-08
+  },
+  "timing_assumption": "Selected input grades available before final exam; confirm with instructor."
+}
